@@ -43,6 +43,16 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\yingdao-automation-0.45.0-win-x64
 
 本版已在本机验证当前用户安装、只读命令和普通卸载保留数据。安装程序未签名。跨版本升级、同版本重装、卸载时删除数据，以及浏览器下载后的 SmartScreen 表现尚未验证。
 
+## 使用许可
+
+安装包免费公开下载，源码不公开，本项目不是开源软件。
+
+- **可以**：个人学习和测试；在自己公司内部开发、运行自动化流程。
+- **不可以**：转卖、做进付费产品或付费课程、用它替别人做收费实施或培训、改名或重新打包后发布、上传到别处供人下载。
+- 想分享给别人，请发本页链接。
+
+完整条款见 [LICENSE](LICENSE)。本项目非影刀官方产品。
+
 ## 使用反馈
 
 遇到安装或使用问题，可以提交 Issue，附上 Windows 版本、操作步骤和错误提示。提交前请去除账号、令牌和业务数据。 [提交问题](https://github.com/buyongqucai/yingdao-automation-releases/issues/new)
