@@ -4,15 +4,15 @@
 
 ## 下载
 
-当前版本为 **0.47.1 试用版**，适用于 **Windows 10/11 x64**。
+当前版本为 **0.55.1 试用版**，适用于 **Windows 10/11 x64**。
 
 | 文件 | 下载 |
 | --- | --- |
-| 安装程序 | [下载 Windows x64 安装程序（EXE）](https://github.com/buyongqucai/yingdao-automation-releases/releases/download/v0.47.1/yingdao-automation-0.47.1-win-x64-setup.exe) |
-| 免安装包 | [下载 Windows x64 免安装包（ZIP）](https://github.com/buyongqucai/yingdao-automation-releases/releases/download/v0.47.1/yingdao-automation-0.47.1-win-x64.zip) |
-| 文件校验 | [下载 SHA-256 校验文件](https://github.com/buyongqucai/yingdao-automation-releases/releases/download/v0.47.1/yingdao-automation-0.47.1-win-x64.sha256) |
+| 安装程序 | [下载 Windows x64 安装程序（EXE）](https://github.com/buyongqucai/yingdao-automation-releases/releases/download/v0.55.1/yingdao-automation-0.55.1-win-x64-setup.exe) |
+| 免安装包 | [下载 Windows x64 免安装包（ZIP）](https://github.com/buyongqucai/yingdao-automation-releases/releases/download/v0.55.1/yingdao-automation-0.55.1-win-x64.zip) |
+| 文件校验 | [下载 SHA-256 校验文件](https://github.com/buyongqucai/yingdao-automation-releases/releases/download/v0.55.1/yingdao-automation-0.55.1-win-x64.sha256) |
 
-[版本说明](https://github.com/buyongqucai/yingdao-automation-releases/releases/tag/v0.47.1) · [全部版本](https://github.com/buyongqucai/yingdao-automation-releases/releases)
+[版本说明](https://github.com/buyongqucai/yingdao-automation-releases/releases/tag/v0.55.1) · [全部版本](https://github.com/buyongqucai/yingdao-automation-releases/releases)
 
 ## 安装前准备
 
@@ -26,7 +26,7 @@
 2. 在完成页复制那句接入说明，粘贴到你常用的 AI 里。之后可从开始菜单「接入 AI」再次复制。
 3. 试第一句话：「检查影刀连接，列出我的应用。先不要打开、修改或运行。」
 
-接入目标有 Codex、Claude、Cursor、Agents、DSH、WorkBuddy、Trae、千问办公；其中只有 DSH 在安装版上实际走通过。名单外的 AI，在安装目录运行 `.\yingdao.exe 接入 --技能目录 <技能目录>`。
+接入目标有 Codex、Claude、Cursor、Agents、DSH、WorkBuddy、Trae、千问办公；其中 DSH 在旧版的安装版上实际走通过；WorkBuddy 和千问办公在 0.55.1 上能认出装好的技能（名字是 `shadowbot`），目前只确认到这一步；其他的还没有实际走通过。名单外的 AI，在安装目录运行 `.\yingdao.exe 接入 --技能目录 <技能目录>`。
 
 卸载：在 Windows「设置 → 应用 → 已安装的应用」里卸载，默认保留你的数据。
 
@@ -39,7 +39,7 @@
 在下载目录打开 PowerShell，运行下面的命令，和校验文件里同名文件那一行比较。校验 ZIP 时换成 ZIP 文件名。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\yingdao-automation-0.47.1-win-x64-setup.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\yingdao-automation-0.55.1-win-x64-setup.exe'
 ```
 
 ## 使用前必读
@@ -51,7 +51,15 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\yingdao-automation-0.47.1-win-x64
 
 ## 试用版说明
 
-安装程序未签名。浏览器下载后是否弹 SmartScreen 提示、在其他电脑上实际安装、从 0.45.0 升级后的数据逐项对照，都还没验证。详见版本说明。
+安装程序未签名。0.55.1 在维护者的电脑上从 0.55.0 原位升级后抽查过，没有逐项测全部功能。
+
+下面这些还没验证，其余见版本说明：
+
+- 在没装过的电脑上第一次安装。
+- 从 0.47.1 或更早的公开版本升级，以及升级后的数据逐项对照。
+- 浏览器下载后是否弹 SmartScreen 提示。
+- TRAE CN 能不能认出装好的技能（要先登录）。
+- 点击 Java 程序里的元素，以及把它们写进应用。读取只试过一个程序：开启 Java 访问桥后，能读到 PyCharm 主菜单的元素。
 
 ## 使用许可
 
