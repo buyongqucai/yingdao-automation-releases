@@ -59,7 +59,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\yingdao-automation-0.55.1-win-x64
 - 从 0.47.1 或更早的公开版本升级，以及升级后的数据逐项对照。
 - 浏览器下载后是否弹 SmartScreen 提示。
 - TRAE CN 能不能认出装好的技能（要先登录）。
-- 读取 Java 程序内部的界面元素。
+- 点击 Java 程序里的元素，以及把它们写进应用。读取只试过一个程序：开启 Java 访问桥后，能读到 PyCharm 主菜单的元素。
 
 ## 使用许可
 
