@@ -4,15 +4,15 @@
 
 ## 下载
 
-当前版本为 **0.55.1 试用版**，适用于 **Windows 10/11 x64**。
+当前版本为 **0.56.3 试用版**，适用于 **Windows 10/11 x64**。
 
 | 文件 | 下载 |
 | --- | --- |
-| 安装程序 | [下载 Windows x64 安装程序（EXE）](https://github.com/buyongqucai/yingdao-automation-releases/releases/download/v0.55.1/yingdao-automation-0.55.1-win-x64-setup.exe) |
-| 免安装包 | [下载 Windows x64 免安装包（ZIP）](https://github.com/buyongqucai/yingdao-automation-releases/releases/download/v0.55.1/yingdao-automation-0.55.1-win-x64.zip) |
-| 文件校验 | [下载 SHA-256 校验文件](https://github.com/buyongqucai/yingdao-automation-releases/releases/download/v0.55.1/yingdao-automation-0.55.1-win-x64.sha256) |
+| 安装程序 | [下载 Windows x64 安装程序（EXE）](https://github.com/buyongqucai/yingdao-automation-releases/releases/download/v0.56.3/yingdao-automation-0.56.3-win-x64-setup.exe) |
+| 免安装包 | [下载 Windows x64 免安装包（ZIP）](https://github.com/buyongqucai/yingdao-automation-releases/releases/download/v0.56.3/yingdao-automation-0.56.3-win-x64.zip) |
+| 文件校验 | [下载 SHA-256 校验文件](https://github.com/buyongqucai/yingdao-automation-releases/releases/download/v0.56.3/yingdao-automation-0.56.3-win-x64.sha256) |
 
-[版本说明](https://github.com/buyongqucai/yingdao-automation-releases/releases/tag/v0.55.1) · [全部版本](https://github.com/buyongqucai/yingdao-automation-releases/releases)
+[版本说明](https://github.com/buyongqucai/yingdao-automation-releases/releases/tag/v0.56.3) · [全部版本](https://github.com/buyongqucai/yingdao-automation-releases/releases)
 
 ## 安装前准备
 
@@ -39,7 +39,7 @@
 在下载目录打开 PowerShell，运行下面的命令，和校验文件里同名文件那一行比较。校验 ZIP 时换成 ZIP 文件名。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\yingdao-automation-0.55.1-win-x64-setup.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\yingdao-automation-0.56.3-win-x64-setup.exe'
 ```
 
 ## 使用前必读
@@ -51,10 +51,11 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\yingdao-automation-0.55.1-win-x64
 
 ## 试用版说明
 
-安装程序未签名。0.55.1 在维护者的电脑上从 0.55.0 原位升级后抽查过，没有逐项测全部功能。
+安装程序未签名。0.56.3 只做过离线检查：构建时的文件清单与反检、解包验收、离线冒烟，以及源码上的单元测试。**没有装过 0.56.3 的安装版。** 0.56.1、0.55.1、0.55.0 都没有公开发布，它们在维护者电脑上的抽查结果见版本说明。
 
 下面这些还没验证，其余见版本说明：
 
+- 0.56.3 安装后的实际操作，包括安装向导画面和完成页的「复制这句话」。
 - 在没装过的电脑上第一次安装。
 - 从 0.47.1 或更早的公开版本升级，以及升级后的数据逐项对照。
 - 浏览器下载后是否弹 SmartScreen 提示。
